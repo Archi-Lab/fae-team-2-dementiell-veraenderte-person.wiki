@@ -1,4 +1,9 @@
+
 # DVP REST API
+## Hypermedia Status Diagramm
+![subdomain_v02](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/REST_API_processes.png)
+
+## REST API Method Call Tabelle
 
 | Method | URI                                    | Action                                      |
 |--------|----------------------------------------|---------------------------------------------|
