@@ -1,0 +1,1 @@
+In diesem Log werden die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
