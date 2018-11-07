@@ -1,5 +1,6 @@
 
 # DVP REST API
+Für den ersten Entwurf haben wir die Status und Übergänge unserer Geschäftsprozesse skizziert. Anschließend  wurden tabellarisch die Handlung detaillierter und vollständiger für alle Value Objects des Aggregats DVP beschrieben. Besonderheiten wie der Fähigkeiten-Link (/abilities) oder das Fehlen der DELETE und PUT Methoden für Ereignis- und Positionsprotokoll sind im [Decision Log](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Decision-Log) näher erläutert.
 ## Hypermedia Status Diagramm (DVP)
 ![REST_API_processes](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/REST_API_processes.png)
 
