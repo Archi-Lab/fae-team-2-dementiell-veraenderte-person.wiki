@@ -16,5 +16,7 @@ HAL steht für Hypertext Application Language und dient durch eine standardisier
 
 ### Hypermedia als State Machine (example: Restbucks)
 
+![state_links_presentation](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/3faltigkeit.png)
+
 Die Idee ist, dass sich analog zu einem Geschäftsprozess in der realen Welt, dem Kunden (bzw. Client) alle seine Möglichkeiten dargelegt werden (Präsentationsschicht). Diese Optionen ergeben sich aus dem Zustand des angestoßenen Prozesses (Applikation, Geschäftslogik) und werden über ein vorher vereinbartes Protokoll kommuniziert (API).
 Da in Webanwendungen typischerweise REST Schnittstellen definiert werden, wurde vorgeschlagen, sich beispielsweise HAL zunutze zu machen und darüber alle Ressourcen der Serverseite dem Client bekannt zu machen. Damit können, bei geschickt gewähltem Design der Schnittstelle, Statusänderungen einer Geschäftslogik durch Benutzerverhalten entkoppelt werden von der Darstellung in einer Clientanwendung. 
