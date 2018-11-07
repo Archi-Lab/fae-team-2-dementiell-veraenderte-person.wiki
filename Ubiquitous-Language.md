@@ -2,7 +2,7 @@ In diesem Artefakt werden alle wichtigen Begriffe der Fachsprache, die diesen Mi
 
 | Begriff| Erklärung                       | Quelle                     | Kommentar             |
 |--------|---------------------------------|----------------------------|-----------------------|
-|  |  |  |  |
+| DVP | Kurz für Dementiell veränderte Person |  | wird auch häufig im Code so referenziert |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
