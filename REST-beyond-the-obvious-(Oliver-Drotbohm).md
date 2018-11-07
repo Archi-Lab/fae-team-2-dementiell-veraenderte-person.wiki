@@ -19,6 +19,5 @@ HAL steht für Hypertext Application Language und dient durch eine standardisier
 Analog zu einem Geschäftsprozess in der realen Welt, wo einem Kunden alle seine Möglichkeiten dargelegt werden, werden einem Client über die REST API seine Optionen bekannt gegeben. Diese Optionen ergeben sich aus dem Zustand des angestoßenen Prozesses (Applikationsschicht, Geschäftslogik) und werden über ein vorher vereinbartes Protokoll kommuniziert (Hypermedia).
 Da in Webanwendungen typischerweise REST Schnittstellen definiert werden, wurde vorgeschlagen, sich beispielsweise HAL zunutze zu machen und darüber alle Ressourcen der Serverseite dem Client bekannt zu machen. Damit können, bei geschickt gewähltem Design der Schnittstelle, Statusänderungen einer Geschäftslogik durch Benutzerverhalten entkoppelt werden von der Darstellung in einer Clientanwendung. 
 
-\begin{center} 
+             
 ![state_links_presentation](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/3faltigkeit.png)
-\end{center}
