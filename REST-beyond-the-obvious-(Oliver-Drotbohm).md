@@ -6,6 +6,10 @@
 
 Es sollte keine Referenzierung auf andere Entitäten geben. Vielmehr sollte immer nur auf die ID eines Geschäftsobjektes/Aggregats-Entität verwiesen werden um bei Datenverkehr, beispielsweise über JSON, eine Kaskadierung von aufeinander referenzierenden Objekten zu verhindern.
 
+## Explizitheit 
+
+DDD sieht es hauptsächlich vor Dinge explizit zu machen - nicht implizit. Beispielsweise einen ZIP-Code nicht als Integer verwenden, sondern besser als als explizites Konzept Zip-Code.
+
 ## Geschäftslogik von Clients entkoppeln
 
 Um die Wartbarkeit und die Kompatibilität von Clients zu erhöhen, wird empfohlen das Domänenwissen möglichst von den Clients zu entfernen. Stattdessen soll das Protokollwissen der Clients, beispielsweise über HAL erhöht werden. Diese standardisierten Notationen verändern sich seltener als Geschäftsvorgänge, weshalb Clients seltener und unabhängiger von sich ändernden Prozessen ein Update erfahren müssen.
