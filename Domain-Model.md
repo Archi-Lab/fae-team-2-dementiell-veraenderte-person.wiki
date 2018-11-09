@@ -1,6 +1,6 @@
 # Version 4 (Aktueller Stand)
 ![subdomain_v02](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/Subdomains_v04.png)
-[Dokumentation der Entscheidungen](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Decision-Log#16112018)
+[Dokumentation der Entscheidungen](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Decision-Log#09112018)
 
 
 # Version 3
