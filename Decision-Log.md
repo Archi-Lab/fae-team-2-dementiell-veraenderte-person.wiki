@@ -1,4 +1,10 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
+## 16.11.2018
+* Der Hauptverantwortliche wird zu einer Rolle im Aggregat der Bezugsperson
+* Das Aggregat der Bezugsperson wird für die eindeutige Begrifflichkeit in "Assoziierte Instanz" umbenannt (short 'AsI')
+* Aufgrund der Zusammenlegung von Hauptverantwortlichen und Bezugsperson und wir nicht mehr eindeutig Bezugspersonen zurückgeben können, benötigen wir einen Service der die Bezugspersonen einer DVP identifiziert und wiedergibt. Name: "Bezugspersonen abfragen"
+* Der Service "Bezugspersonen abfragen" gehört zum Aggregat DVP, da man in den meisten Fällen die Bezugspersonen der DVP erfragen würde als umgekehrt.
+* Es ergeben sich 2 Microservices: DVP und AsI, weil die AsI neben der Verknüpfung zur DVP auch noch Nutzerverwaltungsaufgaben für AsIs hat.
 ## 09.11.2018
 ### 0. Iteration: REST API
 * Alle bisher angedachten Geschäftsprozesse wurden skizziert und als Entwurf in tabellarischer Form dokumentiert.
