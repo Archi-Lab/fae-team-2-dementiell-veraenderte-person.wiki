@@ -1,5 +1,9 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
 ## 16.11.2018
+### 1. Iteration: Spring Boot Implementation
+* Alle Attribute müssen explizit werden
+* REST Controller
+* POM um angegebene Bibliotheken erweitern
 ### 3. Iteration: Context Map
 * Der Hauptverantwortliche wird zu einer Rolle im Aggregat der Bezugsperson
 * Das Aggregat der Bezugsperson wird für die eindeutige Begrifflichkeit in "Assoziierte Instanz" umbenannt (short 'AsI')
