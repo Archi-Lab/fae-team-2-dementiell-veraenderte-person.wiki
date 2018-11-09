@@ -2,6 +2,8 @@
 
 ## Rolle von JPA
 
+JPA wird verwendet um das abstrahierte Geschäftsmodell in Spring Boot als Framework abzubilden
+
 ## Referenzierung von Geschäftsobjekten
 
 Es sollte keine Referenzierung auf andere Entitäten geben. Vielmehr sollte immer nur auf die ID eines Geschäftsobjektes/Aggregats-Entität verwiesen werden um bei Datenverkehr, beispielsweise über JSON, eine Kaskadierung von aufeinander referenzierenden Objekten zu verhindern.
