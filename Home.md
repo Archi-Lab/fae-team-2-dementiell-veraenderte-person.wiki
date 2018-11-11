@@ -10,7 +10,7 @@
 * Maximilian Simon
 
 ## Domänenbeschreibung
-Zu unserer Domäne gehört zentral die Demenziell Veränderte Person (_kurz "dVP", siehe Ubiquitous Language_) mitsamt zugehörigen Services. Dies schließt auch die Pflege der Befugnisse und Fähigkeiten der dvP sowie die Verwaltung von Kalenderfunktionen mit ein. Darüber hinaus zählt auch die assozierte Instanz (_kurz "ASI", siehe Ubiquitous Language_) zu unserer Domäne. Zu den asIs zählen sowohl Bezugspersonen wie Pfleger und Angehörige als auch der mit Administrationsbefugnissen ausgestattete Hauptverantwortliche. 
+Zu unserer Domäne gehört zentral die Demenziell Veränderte Person (_kurz "DVP", siehe Ubiquitous Language_) mitsamt zugehörigen Services. Dies schließt auch die Pflege der Befugnisse und Fähigkeiten der DVP sowie die Verwaltung von Kalenderfunktionen mit ein. Darüber hinaus zählt auch die assozierte Instanz (_kurz "ASI", siehe Ubiquitous Language_) zu unserer Domäne. Zu den asIs zählen sowohl Bezugspersonen wie Pfleger und Angehörige als auch der mit Administrationsbefugnissen ausgestattete Hauptverantwortliche. 
 
 ## Use Cases
 * Demenziell veränderte Person (DVP) anlegen, ändern, löschen (_siehe Lastenheft, I2_UC12,13,16_)
