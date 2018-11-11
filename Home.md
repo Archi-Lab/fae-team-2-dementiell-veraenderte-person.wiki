@@ -12,17 +12,6 @@
 ## Domänenbeschreibung
 Zu unserer Domäne gehört zentral die Demenziell Veränderte Person (_kurz "DVP", siehe Ubiquitous Language_) mitsamt zugehörigen Services. Dies schließt auch die Pflege der Befugnisse und Fähigkeiten der DVP sowie die Verwaltung von Kalenderfunktionen mit ein. Darüber hinaus zählt auch die assozierte Instanz (_kurz "ASI", siehe Ubiquitous Language_) zu unserer Domäne. Zu den asIs zählen sowohl Bezugspersonen wie Pfleger und Angehörige als auch der mit Administrationsbefugnissen ausgestattete Hauptverantwortliche. 
 
-## Use Cases
-* Demenziell veränderte Person (DVP) anlegen, ändern, löschen (_siehe Lastenheft, I2_UC12,13,16_)
-* Einwilligung(en) verwalten
-* Fähigkeiten der DVP verwalten
-* Kalendereinträge für DVP verwalten (Arztbesuche, ...)
-* ändern, löschen, anzeigen, freischalten, sperren (_siehe Lastenheft, I2_UC08-11,14_)
-* Bezugsperson (eingeschränkten) Zugriff auf Einwilligungsdaten der DVP erteilen
-* Profil-Self-Services für Bezugspersonen (Username/Passwort ändern)
-* Einwilligungsdaten der DVP abfragen
-* DVP in einer Pflegeheim-Organisation einem Team zuordnen
-
 ## 0. Iteration
 Initiale Projekterstellung des Aggregats der "Dementiell Veränderten"
 
