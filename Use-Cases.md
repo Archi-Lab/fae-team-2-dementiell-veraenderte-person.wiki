@@ -8,3 +8,5 @@
 * Profil-Self-Services für Bezugspersonen (Username/Passwort ändern)
 * Einwilligungsdaten der DVP abfragen
 * DVP in einer Pflegeheim-Organisation einem Team zuordnen
+* Bewegungsprofil einsehen
+* Ereignisprotokoll einsehen
