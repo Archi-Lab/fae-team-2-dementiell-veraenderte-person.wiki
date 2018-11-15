@@ -1,7 +1,7 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
 ## 16.11.2018
-### Single- vs Multirepository: 
-* _Entweder_ **alle** Microservices in ein Repository (Google, Facebook) _oder_ **jeder** Microservice **einzeln** in ein eigenes Repository (Netflix)
+### Mono- vs Multirepository: 
+* _Entweder_ **alle** Microservices in ein Repository (Mono, vgl. Google, Facebook) _oder_ **jeder** Microservice **einzeln** in ein eigenes Repository (Multi, vgl. Netflix)
 * Domänenweise unüblich --> aktuelle Teamaufteilung nicht wirklich in der Praxis zu finden
 * Wenn wir die Teams auseinander halten möchten, bleibt die Multirepository Lösung
 ### 1. Iteration: REST API
