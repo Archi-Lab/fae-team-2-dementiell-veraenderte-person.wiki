@@ -1,7 +1,8 @@
 ### Szenario Clientsicht (Hypermedia)
 
 ![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/termin-szenario-client.png)
-| | |
+
+|Ressource |Effekt |
 |-|-|
 | self| Nach dem Login erhält die AsI eine Übersicht über alle mit ihr verknüpften DVP. |
 | dvp| Sie wählt die DVP aus, für die sie einen Kalendereintrag erstellen möchte| 
