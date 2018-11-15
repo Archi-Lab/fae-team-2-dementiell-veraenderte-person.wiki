@@ -6,6 +6,7 @@
     2. [Use Cases](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Use-Cases)
     3. [Domain Model](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Domain-Model)
     4. [Ubiquitious Language](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Ubiquitous-Language)
+    5. [Termin Szenario](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Termin-Szenario)
 4. Dokumente für Microservice DVP
     1. [Interne Klassenmodellierung](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Interne-Klassenmodellierung)
     2. [REST-API](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/REST-API-(DVP))
