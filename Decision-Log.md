@@ -10,7 +10,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 ### 1. Iteration: REST API
 * Es wurden für alle Value Objects/Entities */edit und */create Ressources angelegt
 * {ab-id} wurde aus dem POST request für die Fähigkeiten entfernt. Stattdessen wird via PUT die Fähigkeitenliste aktualisiert. die ab-id der betreffenden Fähigkeit wird dann im HTTP-Body mitgeschickt
-* Ein Szenario (Termin für DVP anlegen) wurde als REST mit Hypermedia durchgespielt und Dokumentiert
+* Ein Szenario (Termin für DVP anlegen) wurde als REST mit Hypermedia durchgespielt und dokumentiert
 ### 1. Iteration: Spring Boot Implementation
 * Alle Attribute müssen explizit werden
 * REST Controller
