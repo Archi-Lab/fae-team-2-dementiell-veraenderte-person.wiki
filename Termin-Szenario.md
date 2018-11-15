@@ -1,6 +1,6 @@
 ### Szenario Clientsicht (Hypermedia)
 
-![Szenario mit Hypermedia](/resources/termin-szenario-client.png)
+![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/termin-szenario-client.png)
 
 
 | self| Nach dem Login erhält die AsI eine Übersicht über alle mit ihr verknüpften DVP. |
@@ -11,4 +11,4 @@
 
 ### Szenario REST
 
-![Szenario als REST](/resources/termin-szenario-rest.png)
+![Szenario als REST](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/termin-szenario-rest.png)
