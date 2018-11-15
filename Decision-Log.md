@@ -1,5 +1,8 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
 ## 16.11.2018
+### Use Cases
+* _Ereignisprotokoll einsehen_ hinzugefügt
+* _Bewegungsprofil einsehen_ hinzugefügt
 ### Mono- vs Multirepository: 
 * _Entweder_ **alle** Microservices in ein Repository (Mono, vgl. Google, Facebook) _oder_ **jeder** Microservice **einzeln** in ein eigenes Repository (Multi, vgl. Netflix)
 * Domänenweise unüblich --> aktuelle Teamaufteilung nicht wirklich in der Praxis zu finden
@@ -16,6 +19,8 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Der Hauptverantwortliche wird zu einer Rolle im Aggregat der Bezugsperson
 * Das Aggregat der Bezugsperson wird für die eindeutige Begrifflichkeit in "Assoziierte Instanz" umbenannt (short 'AsI')
 * Es ergeben sich 2 Microservices: DVP und AsI, weil die AsI neben der Verknüpfung zur DVP auch noch Nutzerverwaltungsaufgaben für AsIs hat.
+* _Positionsdaten_ wurde in _Bewegungsprofil_ umbenannt. Das ist nach unserem Verständnis konform mit der Definition des Bewegungsprofils im Lastenhefts und hat den Hintergrund, dass wir den Use Case _Bewegungsprofil einsehen_ hinzugefügt haben
+* _Ereignisprotokoll/-historie_ wurde in _Ereignisprotokoll_ umbenannt. Das hat den Hintergrund, dass wir den Use Case _Ereignisprotokoll einsehen_ hinzugefügt haben
 ## 09.11.2018
 ### 0. Iteration: REST API
 * Alle bisher angedachten Geschäftsprozesse wurden skizziert und als Entwurf in tabellarischer Form dokumentiert.
