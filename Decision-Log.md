@@ -1,5 +1,13 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
 ## 16.11.2018
+### Single- vs Multirepository: 
+* _Entweder_ **alle** Microservices in ein Repository (Google, Facebook) _oder_ **jeder** Microservice **einzeln** in ein eigenes Repository (Netflix)
+* Domänenweise unüblich --> aktuelle Teamaufteilung nicht wirklich in der Praxis zu finden
+* Wenn wir die Teams auseinander halten möchten, bleibt die Multirepository Lösung
+### 1. Iteration: REST API
+* Es wurden für alle Value Objects/Entities */edit und */create Ressources angelegt
+* {ab-id} wurde aus dem POST request für die Fähigkeiten entfernt. Stattdessen wird via PUT die Fähigkeitenliste aktualisiert. die ab-id der betreffenden Fähigkeit wird dann im HTTP-Body mitgeschickt
+* Ein Szenario (Termin für DVP anlegen) wurde als REST mit Hypermedia durchgespielt und Dokumentiert
 ### 1. Iteration: Spring Boot Implementation
 * Alle Attribute müssen explizit werden
 * REST Controller
@@ -8,7 +16,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Der Hauptverantwortliche wird zu einer Rolle im Aggregat der Bezugsperson
 * Das Aggregat der Bezugsperson wird für die eindeutige Begrifflichkeit in "Assoziierte Instanz" umbenannt (short 'AsI')
 * Aufgrund der Zusammenlegung von Hauptverantwortlichen und Bezugsperson und wir nicht mehr eindeutig Bezugspersonen zurückgeben können, benötigen wir einen Service der die Bezugspersonen einer DVP identifiziert und wiedergibt. Name: "Bezugspersonen abfragen"
-* Der Service "Bezugspersonen abfragen" gehört zum Aggregat DVP, da man in den meisten Fällen die Bezugspersonen der DVP erfragen würde als umgekehrt.
+* Der Service "Bezugspersonen abfragen" gehört zum Aggregat DVP, da man in den meisten Fällen eher die Bezugspersonen aus Sicht der DVP erfragen würde als umgekehrt.
 * Es ergeben sich 2 Microservices: DVP und AsI, weil die AsI neben der Verknüpfung zur DVP auch noch Nutzerverwaltungsaufgaben für AsIs hat.
 ## 09.11.2018
 ### 0. Iteration: REST API
