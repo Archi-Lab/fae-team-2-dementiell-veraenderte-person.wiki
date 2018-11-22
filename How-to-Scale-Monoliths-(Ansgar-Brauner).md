@@ -24,7 +24,7 @@ Für das Verständnis des Teamscopes kann es wertvoll sein, sich der Klassifizer
 
 Um die Entwickler erfolgreich zu lenken, greift man auf folgende dreischichtige Leit-Struktur zurück:
 Dem gesamten Entwicklungsprozess übergeordnet stehen die oben erläuterten Designziele **Vertikale Grenzen** und **Dezentralisierung**. 
-Darunter reihen sich eine Reihe von zentralen Architekturprinzipien ein: **Autonomie**, **Automatisierung **, **Technische Kommunikation** und **Richtlinien**. Diese zentralen Architekturprinzipienim Folgenden kurz umrissen, da sie auch für unser Projekt Relevanz zeigen:
+Darunter reihen sich eine Reihe von zentralen Architekturprinzipien ein: **Autonomie**, **Automatisierung**, **Technische Kommunikation** und **Richtlinien**. Diese zentralen Architekturprinzipienim Folgenden kurz umrissen, da sie auch für unser Projekt Relevanz zeigen:
 
 ### Autonomie 
 1. Unabhängiges Deployen: Die Microservices sollen unabhängig deploybar sein, aber die Unabhängigkeit kann auch zu weit getrieben werden. Nicht jedes Team kann einfach komplett selbstständig tun und lassen was es möchte.
@@ -44,8 +44,15 @@ Hierausergeben sich auch Herausforderungen:
 1. API soll RESTful Paradigmen befolgen. Dabei ist auch REST Maturity Level 2 akzeptabel. Level 3 (Businesslogik komplett aus Client ausbauen und in API einbauen) ist vom Implementierungsaufwand her oft komplex, und daher schwer zu fordern und es lohnt sich nicht immer. 
 2. Einsatz von standardisierten Kommunikationstechnologien wie XML, JSON, etc.
 3. Soviel Kommunikation wie möglich asynchron abbilden. Dazu ist es nützlich viele Daten lokal zu halten und auch duplizierte Daten sind notwendig. Als Konsistenzklasse bietet sich _Eventual Consistency_ an.
+4. Jeder Service bietet eine REST-API, eine UI-API und eine Event-API an. 
+5. APIs sollten möglichst clientneutral erstellt werden. Das verringert den Änderungsaufwand wenn neue Clients hinzukommen.
+6. Bei der fortführenden Entwicklung der APIs muss man Breaking Changes im Blick behalten.
+7. Zugriff auf Microservices durch Gateways. Diese können Routing übernehmen, zuständige Services bestimmen, Requests authorisieren, Requests kombinieren und Requests clustern.
 
 ### Richtlinien
 Richtlinien unterstützen die Entwickler bei der Umsetzung der übrigen Ziele. Hier bieten sich handfeste Guides und Manuals zu Themen wie REST, Authentifizierung, etc. an.
 
+## Herausforderungen
+1. Nicht erreichbare Services: Eventing und andere Techniken helfen
 
+Probleme in HTTP/Rest-only Architekture
