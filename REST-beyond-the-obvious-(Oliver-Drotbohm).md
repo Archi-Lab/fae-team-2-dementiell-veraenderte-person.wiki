@@ -1,4 +1,4 @@
-# REST-Workshop - DVP
+# REST-Workshop
 
 ## Rolle von JPA
 
