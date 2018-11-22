@@ -48,11 +48,7 @@ Hierausergeben sich auch Herausforderungen:
 5. APIs sollten möglichst clientneutral erstellt werden. Das verringert den Änderungsaufwand wenn neue Clients hinzukommen.
 6. Bei der fortführenden Entwicklung der APIs muss man Breaking Changes im Blick behalten.
 7. Zugriff auf Microservices durch Gateways. Diese können Routing übernehmen, zuständige Services bestimmen, Requests authorisieren, Requests kombinieren und Requests clustern.
+8. Probleme wie nicht erreichbare Services: Eventing und andere Techniken helfen
 
 ### Richtlinien
 Richtlinien unterstützen die Entwickler bei der Umsetzung der übrigen Ziele. Hier bieten sich handfeste Guides und Manuals zu Themen wie REST, Authentifizierung, etc. an.
-
-## Herausforderungen
-1. Nicht erreichbare Services: Eventing und andere Techniken helfen
-
-Probleme in HTTP/Rest-only Architekture
