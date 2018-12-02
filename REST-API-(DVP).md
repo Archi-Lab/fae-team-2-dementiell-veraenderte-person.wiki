@@ -1,5 +1,27 @@
+## DVP REST API v02
 
-## DVP REST API
+[Änderungsentscheidungen im Decisionlog](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#2-iteration-rest-api)
+
+### Hypermedia Status Diagramm (DVP)
+![REST_dvp_v02](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/REST_dvp_v02.png)
+
+### REST API Method Call Tabelle
+
+| Method | URI                                    | Action                                      |
+|--------|----------------------------------------|---------------------------------------------|
+| POST   | /dvps                                  | Lege eine DVP an                            |
+| GET    | /dvps/{dvp-id}                         | Rufe DVP 'dvp-id' ab                        |
+| PUT    | /dvps/{dvp-id}                         | Aktualisiere DVP 'dvp-id'                   |
+| DELETE | /dvps/{dvp-id}                         | Entferne DVP 'dvp-id' aus Datenbank         |
+| GET    | /dvps/{dvp-id}/consent                 | Rufe Einwilligung von DVP 'dvp-id' ab       |
+| POST   | /dvps/{dvp-id}/consent                 | Lege eine Einwilligung für DVP 'dvp-id' an |
+| DELETE | /dvps/{dvp-id}/consent                 | Entferne Einwilligung der DVP 'dvp-id'      |
+| GET    | /dvps/{dvp-id}/picture                 | Rufe Bild von DVP 'dvp-id' ab               |
+| POST   | /dvps/{dvp-id}/picture                 | Lege ein Bild für DVP 'dvp-id' an           |
+| DELETE | /dvps/{dvp-id}/picture                 | Entferne Bild der DVP 'dvp-id'              |
+| GET    | /dvps/{dvp-id}/incidents               | Rufe Ereignisprotokoll von DVP 'dvp-id' ab  |
+
+## DVP REST API v01
 Für den ersten Entwurf haben wir die Status und Übergänge unserer Geschäftsprozesse skizziert. Anschließend  wurden tabellarisch die Handlung detaillierter und vollständiger für alle Value Objects des Aggregats DVP beschrieben. Besonderheiten wie der Fähigkeiten-Link (/abilities) oder das Fehlen der DELETE und PUT Methoden für Ereignis- und Positionsprotokoll sind im [Decision Log](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Decision-Log) näher erläutert.
 
 ### Hypermedia Status Diagramm (DVP)
