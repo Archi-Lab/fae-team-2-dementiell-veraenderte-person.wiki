@@ -1,3 +1,26 @@
+## DVP REST API v03
+
+[Änderungsentscheidungen im Decisionlog](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#21122018)
+
+### Hypermedia Status Diagramm (DVP)
+
+![REST_dvp_v03](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/REST_dvp_v03.png)
+
+### REST API Method Call Tabelle
+
+| Method | URI                                    | Action                                      |
+|--------|----------------------------------------|---------------------------------------------|
+| POST   | /dvps                                  | Lege eine DVP an                            |
+| GET    | /dvps/{dvp-id}                         | Rufe DVP 'dvp-id' ab                        |
+| PUT    | /dvps/{dvp-id}                         | Aktualisiere DVP 'dvp-id'                   |
+| DELETE | /dvps/{dvp-id}                         | Entferne DVP 'dvp-id' aus Datenbank         |
+| GET    | /dvps/{dvp-id}/consent                 | Rufe Einwilligung von DVP 'dvp-id' ab       |
+| POST   | /dvps/{dvp-id}/consent                 | Lege eine Einwilligung für DVP 'dvp-id' an  |
+| DELETE | /dvps/{dvp-id}/consent                 | Entferne Einwilligung der DVP 'dvp-id'      |
+| GET    | /dvps/{dvp-id}/picture                 | Rufe Bild von DVP 'dvp-id' ab               |
+| POST   | /dvps/{dvp-id}/picture                 | Lege ein Bild für DVP 'dvp-id' an           |
+| DELETE | /dvps/{dvp-id}/picture                 | Entferne Bild der DVP 'dvp-id'              |
+
 ## DVP REST API v02
 
 [Änderungsentscheidungen im Decisionlog](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#2-iteration-rest-api)
