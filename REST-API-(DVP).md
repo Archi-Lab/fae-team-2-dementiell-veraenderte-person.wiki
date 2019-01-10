@@ -14,12 +14,12 @@
 | GET    | /dvps/{dvp-id}                         | Rufe DVP 'dvp-id' ab                        |
 | PUT    | /dvps/{dvp-id}                         | Aktualisiere DVP 'dvp-id'                   |
 | DELETE | /dvps/{dvp-id}                         | Entferne DVP 'dvp-id' aus Datenbank         |
-| GET    | /dvps/{dvp-id}/consent                 | Rufe Einwilligung von DVP 'dvp-id' ab       |
-| POST   | /dvps/{dvp-id}/consent                 | Lege eine Einwilligung für DVP 'dvp-id' an  |
-| DELETE | /dvps/{dvp-id}/consent                 | Entferne Einwilligung der DVP 'dvp-id'      |
-| GET    | /dvps/{dvp-id}/picture                 | Rufe Bild von DVP 'dvp-id' ab               |
-| POST   | /dvps/{dvp-id}/picture                 | Lege ein Bild für DVP 'dvp-id' an           |
-| DELETE | /dvps/{dvp-id}/picture                 | Entferne Bild der DVP 'dvp-id'              |
+| GET    | /dvps/{dvp-id}/einwilligung            | Rufe Einwilligung von DVP 'dvp-id' ab       |
+| POST   | /dvps/{dvp-id}/einwilligung            | Lege eine Einwilligung für DVP 'dvp-id' an  |
+| DELETE | /dvps/{dvp-id}/einwilligung            | Entferne Einwilligung der DVP 'dvp-id'      |
+| GET    | /dvps/{dvp-id}/bild                    | Rufe Bild von DVP 'dvp-id' ab               |
+| POST   | /dvps/{dvp-id}/bild                    | Lege ein Bild für DVP 'dvp-id' an           |
+| DELETE | /dvps/{dvp-id}/bild                    | Entferne Bild der DVP 'dvp-id'              |
 
 ## DVP REST API v02
 
