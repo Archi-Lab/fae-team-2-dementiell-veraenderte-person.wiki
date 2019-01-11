@@ -9,8 +9,7 @@ Event informiert über geänderte Daten zu einer DVP, wird von mehreren Microser
 * Funktioniert
    * DVP wird gepublished bei creation event (dvp-created) und bei deletion event (dvp-deletion)
    * Der EventPublishingEntityListener sorgt dafür, dass die Nachrichten erst abgefeuert werden, NACHDEM in der Datenbank geschrieben wurde (@PrePersist, @PreRemove)
+   * Objekte werden nun nicht mehr als String versendet, sondern unverändert losgeschickt (Explizit!)
 * Funktioniert nicht
    * DVP update Event wird nicht gesendet (dvp-update) (@PreUpdate). Logger: 
       > INFO 1192 --- [askExecutor-108] d.t.k.f.m.i.e.i.DomainEventPublisher     : Received message to publish event for id 
-
-   * Auflösen der Objecte - Beispiel: {"Vorname":{"Vorname":"Axel"}} Anstelle von {"Vorname":"Axel"}
