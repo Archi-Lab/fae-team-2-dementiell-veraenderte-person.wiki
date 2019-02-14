@@ -17,6 +17,7 @@ Event informiert über geänderte Daten zu einer DVP, wird von mehreren Microser
           "alter": {
             "alter": 65
           },
+          "geschlecht": "F",
           "id": "d7351d9a-9965-4335-a324-77aaf0a8af41",
           "version": 0,
           "einwilligung": {
