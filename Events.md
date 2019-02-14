@@ -40,10 +40,9 @@ Event informiert über geänderte Daten zu einer DVP, wird von mehreren Microser
 
 ## Entwicklungsstand
 
-* Funktioniert
-   * DVP wird gepublished bei creation event (dvp-created) und bei deletion event (dvp-deletion)
-   * Der EventPublishingEntityListener sorgt dafür, dass die Nachrichten erst abgefeuert werden, NACHDEM in der Datenbank geschrieben wurde (@PrePersist, @PreRemove)
-   * Objekte werden nun nicht mehr als String versendet, sondern unverändert losgeschickt (Explizit!)
-* Funktioniert nicht
-   * DVP update Event wird nicht gesendet (dvp-update) (@PreUpdate). Logger: 
-      > INFO 1192 --- [askExecutor-108] d.t.k.f.m.i.e.i.DomainEventPublisher     : Received message to publish event for id 
+* Generischer Publisher von REWE wurde verwendet
+* Ein Event wird auf der **_dvp_**-Topic veröffentlicht, wenn die Dementiell Veränderte Person..
+   * erstellt wird: _dvp-created_
+   * updated wird: _dvp-updated_
+   * gelöscht wird: _dvp-deleted_
+* Objekte werden nicht als String versendet, sondern unverändert losgeschickt (Explizit!)
