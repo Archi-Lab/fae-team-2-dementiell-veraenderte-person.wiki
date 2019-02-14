@@ -45,4 +45,4 @@ Event informiert über geänderte Daten zu einer DVP, wird von mehreren Microser
    * erstellt wird: _dvp-created_
    * updated wird: _dvp-updated_
    * gelöscht wird: _dvp-deleted_
-* Objekte werden nicht als String versendet, sondern unverändert losgeschickt (Explizit!)
+* DVP-Attribut-Objekte werden nicht als String versendet, sondern unverändert losgeschickt (Explizit!)
