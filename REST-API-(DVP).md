@@ -1,3 +1,20 @@
+## DVP REST API v04
+
+[Änderungsentscheidungen im Decisionlog](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#01022019)
+
+### Hypermedia Status Diagramm (DVP)
+
+![REST_dvp_v04](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/REST_dvp_v04.png)
+
+### REST API Method Call Tabelle
+
+| Method | URI                                    | Action                                      |
+|--------|----------------------------------------|---------------------------------------------|
+| POST   | /dvps                                  | Lege eine DVP an                            |
+| GET    | /dvps/{dvp-id}                         | Rufe DVP 'dvp-id' ab                        |
+| PUT    | /dvps/{dvp-id}                         | Aktualisiere DVP 'dvp-id'                   |
+| DELETE | /dvps/{dvp-id}                         | Entferne DVP 'dvp-id' aus Datenbank         |
+
 ## DVP REST API v03
 
 [Änderungsentscheidungen im Decisionlog](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#21122018)
