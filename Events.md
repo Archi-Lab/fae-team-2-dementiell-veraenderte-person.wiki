@@ -40,7 +40,7 @@ Event informiert über geänderte Daten zu einer DVP, wird von mehreren Microser
 
 ## Entwicklungsstand
 
-* Generischer Publisher von REWE wurde verwendet
+Ein generischer Publisher von [REWE](https://github.com/rewe-digital/integration-patterns) wurde verwendet
 * Ein Event wird auf der **_dvp_**-Topic veröffentlicht, wenn die Dementiell Veränderte Person..
    * erstellt wird: _dvp-created_
    * updated wird: _dvp-updated_
