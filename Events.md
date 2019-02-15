@@ -46,3 +46,5 @@ Event informiert über geänderte Daten zu einer DVP, wird von mehreren Microser
    * updated wird: _dvp-updated_
    * gelöscht wird: _dvp-deleted_
 * DVP-Attribut-Objekte werden nicht als String versendet, sondern unverändert losgeschickt (Explizit!)
+
+Die übernommenen Klassen von REWE sind im Code im Ordner infrastructure._eventing_ zu finden. 
