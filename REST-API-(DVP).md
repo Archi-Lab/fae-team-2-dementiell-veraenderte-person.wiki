@@ -15,7 +15,7 @@
 | PUT    | /dvps/{dvp-id}                         | Aktualisiere DVP 'dvp-id'                   |
 | DELETE | /dvps/{dvp-id}                         | Entferne DVP 'dvp-id' aus Datenbank         |
 
-### Example Rest Body for POST and PUT
+### Beispiel Rest Body für POST und PUT
 
     {
         "vorname": {
