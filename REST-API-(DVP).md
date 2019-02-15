@@ -17,27 +17,27 @@
 
 ### Example Rest Body for POST and PUT
 
-     {
-         "vorname": {
-             "vorname": "Petra"
-         },
-         "nachname": {
-             "nachname": "Schmidt"
-         },
-         "alter": {
-             "alter": 63
-         },
-         "geschlecht": "F",
-         "einwilligung": {
-             "text": "Ich bin hiermit einverstanden, dass.."
-         },
-         "bild": {
-             "pfad": "Pfad"
-         },
-         "tracker": {
-             "key": "c11430ed-5aad-3d98-84fb-00fbac3cb9e9"
-         }
-     }
+    {
+        "vorname": {
+            "vorname": "Petra"
+        },
+        "nachname": {
+            "nachname": "Schmidt"
+        },
+        "alter": {
+            "alter": 63
+        },
+        "geschlecht": "F",
+        "einwilligung": {
+            "text": "Ich bin hiermit einverstanden, dass.."
+        },
+        "bild": {
+            "pfad": "Pfad"
+        },
+        "tracker": {
+            "key": "c11430ed-5aad-3d98-84fb-00fbac3cb9e9"
+        }
+    }
 
 ## DVP REST API v03
 
