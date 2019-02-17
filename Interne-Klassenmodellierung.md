@@ -1,4 +1,4 @@
-![Klassenmodell](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/ressources/dvpmodel.png)
+![Klassenmodell](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/dvpmodel.png)
 
 ### Building Blocks in Klassen umgesetzt:
 * DVP - @Entity
