@@ -1,16 +1,11 @@
-## 0. Iteration
-Initiale Projekterstellung des Aggregats der "Dementiell Veränderten"
-
-[DVP_IMG](https://drive.google.com/open?id=1_FlYblPJcDtjqIumcd_6pUyBgUWvPpZc)
+![Klassenmodell](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/Subdomains_v08.png)
 
 ### Building Blocks in Klassen umgesetzt:
 * DVP - @Entity
+* Alter - @Embeddable (used as @Embedded)
 * Bild - @Embeddable (used as @Embedded)
 * Einwilligung - @Embeddable (used as @Embedded)
-* Ereignis - @Embeddable (used as @ElementCollection)
-* Faehigkeit - @Embeddable (used as @ElementCollection)
-* Kalendereintrag - @Embeddable (used as @ElementCollection)
-* Position - @Embeddable (used as @ElementCollection)
-
-### Unit Tests
-..für CRUD Operationen
+* Geschlecht - @Embeddable (used as @Embedded)
+* Nachname - @Embeddable (used as @Embedded)
+* Tracker - @Embeddable (used as @Embedded)
+* Vorname - @Embeddable (used as @Embedded)
